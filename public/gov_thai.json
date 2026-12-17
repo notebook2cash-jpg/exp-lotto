@@ -2,7 +2,7 @@
   "lottery": "thai_government",
   "lottery_name": "หวยรัฐบาลไทย",
   "source_url": "https://exphuay.com/calculate/goverment",
-  "fetched_at": "2026-12-16T11:57:27.741Z",
+  "fetched_at": "2026-12-17T06:43:25.705Z",
   "window": {
     "latest_n_draws": 30
   },
