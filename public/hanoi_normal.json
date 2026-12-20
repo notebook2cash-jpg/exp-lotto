@@ -2,7 +2,7 @@
   "lottery": "hanoi_normal",
   "lottery_name": "หวยฮานอยปกติ",
   "source_url": "https://exphuay.com/calculate/minhngoc",
-  "fetched_at": "2026-12-19T05:53:58.027Z",
+  "fetched_at": "2026-12-20T05:49:21.625Z",
   "window": {
     "latest_n_draws": 30
   },
